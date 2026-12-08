@@ -92,5 +92,7 @@ Thumbs.db
 
 # Local contacts and WhatsApp session data
 Contact info example.xlsx
+log.csv
 .wwebjs_auth/
 .wwebjs_cache/
+Context.ms
